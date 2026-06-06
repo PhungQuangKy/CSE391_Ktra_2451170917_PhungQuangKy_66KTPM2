@@ -8,13 +8,13 @@
     },
     {
       "id": 2,
-      "name": "Design giao diện Figma cho dự án mới",
+      "name": "Hoc code",
       "priority": "Medium",
       "status": "In Progress"
     },
     {
       "id": 3,
-      "name": "Đọc sách Clean Code 30 phút",
+      "name": "Hoc anh",
       "priority": "Low",
       "status": "Done"
     },
