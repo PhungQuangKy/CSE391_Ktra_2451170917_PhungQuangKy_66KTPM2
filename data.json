@@ -1,0 +1,34 @@
+{
+  "tasks": [
+    {
+      "id": 1,
+      "name": "Học cấu trúc dữ liệu và giải thuật",
+      "priority": "High",
+      "status": "To Do"
+    },
+    {
+      "id": 2,
+      "name": "Design giao diện Figma cho dự án mới",
+      "priority": "Medium",
+      "status": "In Progress"
+    },
+    {
+      "id": 3,
+      "name": "Đọc sách Clean Code 30 phút",
+      "priority": "Low",
+      "status": "Done"
+    },
+    {
+      "id": 4,
+      "name": "Hoc toan",
+      "priority": "High",
+      "status": "In Progress"
+    },
+    {
+      "id": 5,
+      "name": "Hoc van",
+      "priority": "Medium",
+      "status": "Done"
+    }
+  ]
+}
