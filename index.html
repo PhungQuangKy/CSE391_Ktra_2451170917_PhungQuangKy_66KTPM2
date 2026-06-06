@@ -43,6 +43,77 @@
           <h4 id="form-title" class="fw-bold m-0">Add Task</h4>
           <button id="btn-close-form" class="btn-close" type="button"></button>
         </div>
+        <form id="task-form">
+          <input type="hidden" id="task-id-edit" />
+          <div class="mb-3">
+            <label class="form-label fw-bold text-secondary small">Task</label>
+            <input
+              type="text"
+              id="task-input"
+              class="form-control py-2 rounded-3"
+              placeholder="Type your task here..."
+              required
+            />
+          </div>
+
+          <div class="mb-4">
+            <label class="form-label fw-bold text-secondary small d-block"
+              >Priority</label
+            >
+            <div class="btn-group" role="group">
+              <input
+                type="radio"
+                class="btn-check"
+                name="priority"
+                id="prio-high"
+                value="High"
+                checked
+              />
+              <label
+                class="btn btn-outline-danger px-4 rounded-3 me-2"
+                for="prio-high"
+                >High</label
+              >
+
+              <input
+                type="radio"
+                class="btn-check"
+                name="priority"
+                id="prio-medium"
+                value="Medium"
+              />
+              <label
+                class="btn btn-outline-warning px-4 rounded-3 me-2"
+                for="prio-medium"
+                >Medium</label
+              >
+
+              <input
+                type="radio"
+                class="btn-check"
+                name="priority"
+                id="prio-low"
+                value="Low"
+              />
+              <label
+                class="btn btn-outline-success px-4 rounded-3"
+                for="prio-low"
+                >Low</label
+              >
+            </div>
+          </div>
+
+          <div class="d-flex justify-content-end">
+            <button
+              type="submit"
+              id="btn-submit-form"
+              class="btn btn-secondary px-4 text-white fw-bold rounded-3"
+              style="background-color: #718096"
+            >
+              Add
+            </button>
+          </div>
+        </form>
       </div>
     </div>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
